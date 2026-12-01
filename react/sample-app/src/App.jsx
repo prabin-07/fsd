@@ -1,17 +1,14 @@
-import { useState } from 'react'
-import heroImg from './assets/hero.png'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
 import './App.css'
+import ShowNav from './components/Navbar'
+import ShowContent from './components/Content'
+import Footer from './components/Footer'
 
 function App() {
-  const [count, setCount] = useState(0)
-
   return (
     <>
-      <p>
-        hey
-      </p>
+      <ShowNav/>
+      <ShowContent/>
+      <Footer/>
     </>
   )
 }
