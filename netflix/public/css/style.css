@@ -336,6 +336,28 @@ textarea {
     background-position: center;
 }
 
+.poster-image {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.movie-poster .poster-n,
+.movie-poster .poster-label {
+    z-index: 1;
+}
+
+.detail-poster-image {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.45;
+}
+
 .poster-n {
     position: absolute;
     top: 11px;
@@ -672,6 +694,29 @@ textarea {
 .field-group small {
     color: #858585;
     font-size: 0.75rem;
+}
+
+.upload-field input[type="file"] {
+    min-height: auto;
+    padding: 9px;
+    border-style: dashed;
+    color: #c9c6cc;
+    cursor: pointer;
+}
+
+.upload-field input[type="file"]::file-selector-button {
+    margin-right: 12px;
+    padding: 8px 12px;
+    border: 0;
+    border-radius: 5px;
+    color: #fff;
+    background: #39353b;
+    font: inherit;
+    cursor: pointer;
+}
+
+.upload-field input[type="file"]::file-selector-button:hover {
+    background: #51464c;
 }
 
 .field-row {

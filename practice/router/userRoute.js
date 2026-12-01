@@ -2,9 +2,11 @@ const express = require('express')
 const router = express.Router()
 const userModel = require('../models/userModel')
 const bcrypt = require('bcrypt')
+const session = require('express-session')
 
 router.get("/login", async (req,res) => {
     try{
+        req.session.username = 
         res.render('login')
     }
     catch{

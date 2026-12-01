@@ -6,16 +6,16 @@
     <meta name="theme-color" content="#141414">
     <title>Add a Movie | Netflix</title>
     <link rel="stylesheet" href="/css/style.css">
-    <link rel="icon" href="../files/netflix.png" type="image/x-icon">
+    <link rel="icon" href="../public/css/files/netflix.png" type="image/x-icon">
 </head>
 <body class="add-page">
     <header class="site-header">
         <a class="wordmark" href="/" aria-label="Netflix home">NETFLIX</a>
         <nav class="main-nav" aria-label="Main navigation">
-            <a href="/Movies">Home</a>
+            <a href="/">Home</a>
             <a href="/Movies/addMovies">Movies</a>
         </nav>
-        <a class="header-action" href="/Movies">Back to home <span aria-hidden="true">→</span></a>
+        <a class="header-action" href="/">Back to home <span aria-hidden="true">→</span></a>
     </header>
     <main class="form-layout">
         <div class="form-intro">
@@ -27,7 +27,7 @@
         <section class="form-card" aria-labelledby="form-title">
             <h2 id="form-title">Movie details</h2>
             <p class="form-note">Fields marked with <span>*</span> are required.</p>
-            <form action="/Movies/addMovies" method="post">
+            <form action="/Movies/addMovies" method="post" enctype="multipart/form-data">
                 <div class="field-group">
                     <label for="movie_title">Movie title <span>*</span></label>
                     <input id="movie_title" name="title" type="text" placeholder="e.g. The Grand Budapest Hotel" required maxlength="150" autocomplete="off">
@@ -60,6 +60,11 @@
                     <div class="field-group">
                         <label for="cast">Cast</label>
                         <input id="cast" name="cast" type="text" placeholder="e.g. Actor One, Actor Two" maxlength="500">
+                    </div>
+                    <div class="field-group upload-field">
+                        <label for="movie-poster">Movie poster</label>
+                        <input id="movie-poster" type="file" name="moviePost" accept="image/*">
+                        <small>Choose an image file for the movie poster.</small>
                     </div>
                 </div>
                 <div class="form-actions">

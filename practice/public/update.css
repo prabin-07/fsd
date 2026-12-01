@@ -65,6 +65,32 @@ input:focus { border-color: #7e9274; box-shadow: 0 0 0 3px rgb(126 146 116 / 13%
 .upload-action { margin-left: auto; padding: 8px 11px; border: 1px solid #e6e4da; border-radius: 3px; background: #fff; color: #40583f; font-size: .7rem; font-weight: 600; }
 .file-input { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 
+form > img {
+    display: block;
+    width: 100%;
+    max-height: 240px;
+    margin-top: 2px;
+    border: 1px solid #e6e4da;
+    border-radius: 4px;
+    background: #f8f9f4;
+    object-fit: contain;
+}
+
+input[type="file"] {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
+
+input[type="file"]:focus-visible + button,
+input[type="file"]:focus-visible ~ button {
+    outline: 2px solid #40583f;
+    outline-offset: 3px;
+}
+
 button {
     display: flex;
     min-height: 50px;
