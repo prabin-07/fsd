@@ -2,43 +2,43 @@ import Carousel from 'react-bootstrap/Carousel';
 
 function ShowContent() {
   return (
-     <Carousel>
+    <Carousel>
       <Carousel.Item>
         <img
           className="d-block w-100"
-          src="https://picsum.photos/id/1018/1200/500"
-          alt="First slide"
+          src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=1200&h=500&q=85"
+          alt="Hiker enjoying a mountain landscape"
         />
 
         <Carousel.Caption>
-          <h3>First slide label</h3>
-          <p>Nulla vitae elit libero, a pharetra augue mollis interdum.</p>
+          <h3>Find Your Mountain Escape</h3>
+          <p>Step onto the trail and take in the quiet beauty of the mountains.</p>
         </Carousel.Caption>
       </Carousel.Item>
 
       <Carousel.Item>
         <img
           className="d-block w-100"
-          src="https://picsum.photos/id/1015/1200/500"
-          alt="Second slide"
+          src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1200&h=500&q=85"
+          alt="Alpine lake surrounded by mountains"
         />
 
         <Carousel.Caption>
-          <h3>Second slide label</h3>
-          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+          <h3>Discover Alpine Lakes</h3>
+          <p>Unwind beside clear waters surrounded by dramatic peaks.</p>
         </Carousel.Caption>
       </Carousel.Item>
 
       <Carousel.Item>
         <img
           className="d-block w-100"
-          src="https://picsum.photos/id/1019/1200/500"
-          alt="Third slide"
+          src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&h=500&q=85"
+          alt="Scenic road through a travel destination"
         />
 
         <Carousel.Caption>
-          <h3>Third slide label</h3>
-          <p>Praesent commodo cursus magna, vel scelerisque nisl consectetur.</p>
+          <h3>Take the Scenic Route</h3>
+          <p>Make the journey part of the adventure on a road through stunning landscapes.</p>
         </Carousel.Caption>
       </Carousel.Item>
     </Carousel>
